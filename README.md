@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on AI Agents, GenAI Applications & Cloud Projects<br>👯 I’m looking to collaborate on Open Source, AI & Full Stack Projects<br>🤝 I’m looking for help with Advanced GenAI Architectures & Scalable Systems<br>🌱 I’m currently learning LLM Engineering, RAG Pipelines & Kubernetes<br>💬 Ask me about AWS, Python, DevOps, GenAI & Automation<br>⚡ Fun fact: I love basketball, long drives, and building cool AI stuff ☕🚗🏀<br>
+🔭 I’m currently working on AI Agents, GenAI Applications & Cloud Projects<br>👯 I’m looking to collaborate on Open Source, AI & Full Stack Projects<br>🤝 I’m looking for help with Advanced GenAI Architectures & Scalable Systems<br>🌱 I’m currently learning LLM Engineering, RAG Pipelines & Kubernetes<br>💬 Ask me about GenAI, AWS, Python, DevOps & Automation<br>⚡ Fun fact: I love basketball, long drives, and building cool AI stuff ☕🚗🏀<br>
 
 
 ## 🌐 Socials:
